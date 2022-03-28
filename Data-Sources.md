@@ -11,5 +11,6 @@ Computer Science
 * Other Software dependencies
 
 Economics and Business
+* Supply chain - https://www.importyeti.com/
 * Supply chain - https://www.whitehouse.gov/briefing-room/statements-releases/2022/03/15/fact-sheet-biden-harris-administration-announces-new-initiative-to-improve-supply-chain-data-flow/
 
